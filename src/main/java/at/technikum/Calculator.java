@@ -1,9 +1,10 @@
-package org.example;
+package at.technikum;
 
 public class Calculator {
 
     public int add(int a, int b) {
         return a + b;
+        //test
 
     }
 }
