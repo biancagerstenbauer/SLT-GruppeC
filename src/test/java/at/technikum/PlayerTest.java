@@ -9,6 +9,7 @@ class PlayerTest {
         assertEquals('X', new Player('X').getMarker());
     }
 
+
     @Test
     void playerOShouldHaveCorrectMarker() {
 
